@@ -19,7 +19,6 @@ By connecting healthcare providers through a unified platform, **Hakeem** helps 
 - **Clara Saed**
 - **Eman Elnady**
 - **Mostafa Sherif**
-- **Menna Ashour**
 
 ---
 
@@ -47,7 +46,7 @@ The project will be presented as a complete **UI/UX case study**, covering the r
 
 The complete UI/UX design and interactive prototype of **Hakeem** are available on Figma.
 
-**[View Hakeem UI/UX Design on Figma](https://www.figma.com/design/eoT5jYCLcLc9vSxK29qB7d/Untitled?node-id=0-1&t=NTYMFQYbShzTcxBc-1)**
+**[View Hakeem UI/UX Design on Figma]([https://www.figma.com/design/eoT5jYCLcLc9vSxK29qB7d/Untitled?node-id=0-1&t=NTYMFQYbShzTcxBc-1](https://www.figma.com/design/NM02tab22819e3kSxakDOo/UI-UX-Hakeem-Final-Edit?node-id=6089-5939&t=B0mwNLmBNX70IjUL-1))**
 
 ---
 
